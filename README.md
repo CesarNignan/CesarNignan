@@ -1,28 +1,29 @@
-# Hey, I'm Cesar 👋🏾
+# César Nignan
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cesarnignan)
+**Cloud Infrastructure & DevOps**  
+Brazzaville, Republic of the Congo · UTC+1
 
-### ☁️ Cloud Engineering Student | Linux | AWS | DevOps | Building Skills in Infrastructure & Automation
+I build cloud environments with infrastructure as code and test how they behave when something fails. My work focuses on network design, deployment automation, access control, monitoring, and recovery. I document what I built, why I made those choices, and how I verified that it worked.
 
-I'm currently pursuing my journey in Cloud Engineering through **AltSchool Africa**, developing hands-on skills in Linux, AWS, infrastructure, automation, DevOps, and cloud security.
+## Selected projects
 
-My goal goes beyond completing a program or learning tools. I want to develop a deep understanding of how systems work, how infrastructure is designed, and how to solve real-world engineering problems.
+### [CloudNest](https://github.com/CesarNignan/CloudNest) · Three-tier AWS infrastructure
+I built a three-tier AWS lab with nested CloudFormation stacks, private EC2 instances behind an Application Load Balancer, and PostgreSQL on RDS. In testing, the app scaled from one instance to two and back as CPU load changed. I also terminated an app instance and confirmed the replacement could still read the same notes. [View the test results](https://github.com/CesarNignan/CloudNest/blob/main/evidence/results.md).
 
-Along the way, I've built several projects using different AWS services, tools, architectural approaches, and problem-solving techniques. These projects allow me to put theory into practice, make technical decisions, troubleshoot issues, and continuously improve my engineering skills.
+### [AWS Secure Backup Pipeline](https://github.com/CesarNignan/aws-secure-backup-pipeline) · Linux automation and IAM
+I used Bash to automate backups from a private EC2 instance to S3. I verified that the instance role could upload backups but couldn’t delete them.
 
-**Feel free to explore my pinned repositories to see what I've built, and visit my other repositories for more projects, experiments, and ongoing work.**
+### [Ceev](https://github.com/CesarNignan/ceev-ai-career) · Serverless application
+I co-built a serverless AWS app that parses résumés and helps job seekers tailor them to job descriptions.
 
----
+## Tools I use
 
-## What I'm Currently Learning
+- **Infrastructure and automation:** AWS CloudFormation, AWS CLI, Bash, and Python for Lambda functions.
+- **Systems and version control:** Linux, Git, and GitHub.
+- **AWS infrastructure and operations:** EC2, VPC, IAM, S3, RDS, CloudWatch, and Systems Manager.
 
-- 🐧Linux & System Administration
-- Bash Scripting
-- ☁️ Cloud Computing & Infrastructure
-- 🌐 Networking
-- 🐈‍⬛ Git & GitHub
-- 🐳 Containers & Docker
-- ♾️ DevOps & CI/CD
--  Infrastructure as Code
-- 🔐 Cloud Security
-- 🛡️ Monitoring & Observability
+**Next up:** Terraform for provisioning AWS infrastructure.
+
+## Contact
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/cesarnignan/).
